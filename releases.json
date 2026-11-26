@@ -5,5 +5,12 @@
   "olives": 0,
   "commit": "9c5d872bba26679075eaf955f26bd1eb9d78855f",
   "base": "https://cdn.jsdelivr.net/gh/joashberk/olive-bible-releases@9c5d872bba26679075eaf955f26bd1eb9d78855f/"
+ },
+ {
+  "version": "v2026.11.26",
+  "releasedAt": "2026-11-26T22:41:11Z",
+  "olives": 80,
+  "commit": "6c7954d4ca2eeff9b2355edc0ee8ec31c022bd34",
+  "base": "https://cdn.jsdelivr.net/gh/joashberk/olive-bible-releases@6c7954d4ca2eeff9b2355edc0ee8ec31c022bd34/"
  }
 ]
